@@ -2,37 +2,9 @@
   "latest": {
     "version": "0.2.0",
     "url": "https://github.com/Cornix1999/slycor/releases/latest",
-    "summary": {
-      "ru": "Автозагрузка витрин в Steam в 1 клик, проекты .slycor и автосохранение.",
-      "en": "One-click Steam showcase auto-upload, .slycor projects, and autosave."
-    },
     "notes": {
-      "ru": [
-        "Фоновая автозагрузка витрин в Steam с выбором слотов и рядов",
-        "Сворачиваемый мини-виджет прогресса",
-        "Проекты .slycor и автосохранение в IndexedDB"
-      ],
-      "en": [
-        "Background Steam showcase auto-upload with slot & stack selection",
-        "Minimizable floating progress widget",
-        ".slycor project files and IndexedDB autosave"
-      ]
-    }
-  },
-  "earlyAccess": {
-    "version": "0.2.0",
-    "url": "https://boosty.to/cornix",
-    "summary": {
-      "ru": "Ранняя сборка доступна подписчикам SLYCOR Early Access на Boosty.",
-      "en": "Early build is available for SLYCOR Early Access supporters on Boosty."
-    },
-    "notes": {
-      "ru": [
-        "Ранний доступ к новым функциям за 2–3 недели до публичного релиза"
-      ],
-      "en": [
-        "Early access to new features 2–3 weeks before public release"
-      ]
+      "ru": "Авто-загрузка витрин в Steam в 1 клик, проекты .slycor, автосохранение сессий, фиксы 4K/HDR видео и полная локализация RU/EN.",
+      "en": "1-click Steam showcase auto-upload, .slycor projects, session auto-save, 4K/HDR video fixes, and full RU/EN localization."
     }
   }
 }
