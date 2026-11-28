@@ -21,7 +21,7 @@
 ---
 
 <div align="center">
-  <img src="preview-ui.jpg" alt="Интерфейс SLYCOR" width="95%" />
+  <img src="preview-ui.png" alt="Интерфейс SLYCOR" width="95%" />
 </div>
 
 ---
@@ -55,7 +55,7 @@
 🔍 **[Проверить SLYCOR_Setup_0.2.0.exe на VirusTotal](https://github.com/Cornix1999/slycor/releases/latest)** *(ссылка на свежий отчёт будет добавлена сразу после загрузки релиза)*
 
 <div align="center">
-  <img src="virustotal.jpg" alt="Отчет VirusTotal SLYCOR" width="85%" />
+  <img src="virustotal.png" alt="Отчет VirusTotal SLYCOR" width="85%" />
 </div>
 
 > **⚠️ Примечание по Windows SmartScreen и антивирусам (False Positive):**
