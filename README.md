@@ -30,21 +30,25 @@
 
 **SLYCOR** — бесплатная, быстрая и полностью локальная программа для оформления профиля Steam без онлайн-конструкторов, очередей, водяных знаков и передачи ваших данных на сторонние серверы. Все релизы выходят сразу и бесплатно на GitHub.
 
-### 🔥 Главные возможности `v0.2.0-alpha`:
-* **🚀 Авто-загрузка и установка витрин в Steam в 1 клик:**
-  * Встроенный 3-экранный мастер без браузера и консоли `F12`: программа сама проверяет слоты вашего профиля, загружает нарезанные фрагменты с невидимым названием (`⠀`) и сразу устанавливает витрину в профиль.
-  * Переключение между **Витриной иллюстраций** и **Витриной скриншотов**, выбор конкретных рядов в **Мастерской** без затирания остальных, автоматическая установка **Аватара**, отмена очереди и сворачивание прогресса в компактный плавающий мини-виджет.
+### ✨ Что нового в `v0.2.0-alpha` (по сравнению с `v0.1.x`)
+* **🚀 Авто-загрузка и установка витрин в Steam в 1 клик:** новый 3-экранный мастер без браузера и консоли `F12` — инспекция слотов профиля, загрузка фрагментов с невидимым названием (`⠀`), переключение между **Витриной иллюстраций** и **Витриной скриншотов**, выбор конкретных рядов в **Мастерской** без затирания остальных, автоустановка **Аватара**, отмена очереди, плавающий мини-виджет прогресса и автоочистка временных файлов.
+* **💾 Система проектов `.slycor` и автосохранение:** фоновое сохранение рабочей сессии в `IndexedDB` (с сохранением прозрачности PNG и настроек вкладок), сохранение порядка и скрытых витрин в `localStorage`, а также экспорт/импорт проектов `.slycor` (`Ctrl+S`).
+* **👥 Возврат блоков «Друзья» и «Группы»:** восстановлено отображение друзей и групп в сайдбаре живого мокапа профиля.
+* **⌨️ Хоткеи и Drag-and-Drop:** добавлены горячие клавиши (`Ctrl+Tab` / `Ctrl+Shift+Tab`, `Space` для панорамирования, `Ctrl+S`, `Ctrl+E`) и перетаскивание изображений/видео прямо из Проводника.
+* **🔔 Информер обновлений:** автоматическая проверка новых версий на GitHub прямо в шапке программы.
+* **🛠️ Важные исправления:** починена конвертация 4K / HDR / `ycgco`-видео в FFmpeg, исправлен порядок обрезки в Gifsicle, устранены чёрные полосы на фрагментах, отключён ошибочный Hex-патч для не-Мастерской и исправлена ошибка окна входа Steam (`HRESULT 0x8007139F`).
+
+### 🔥 Базовые возможности
 * **🎯 4 точных шаблона витрин Steam:**
   * **Иллюстрации (`Artwork`):** `506 + 100 px` с точным зазором `8 px`.
   * **Избранная иллюстрация (`Featured`):** цельный блок `630 px`.
   * **Мастерская (`Workshop`):** нарезка на `5 колонок по 150 px` (зазор `4 px`), алгоритм **«Убрать полосы с картинки»** для готовых артов и **стек на 1, 2 или 3 ряда**.
   * **Аватар (`Avatar`):** `184 × 184 px`.
-* **💾 Система проектов `.slycor` и автосохранение:** рабочая сессия (включая прозрачность PNG и настройки вкладок) автоматически сохраняется локально в `IndexedDB`. Готовый проект можно сохранить в файл `.slycor` (`Ctrl+S`) и открыть позже.
 * **🎬 Видео → GIF (включая 4K / HDR):** перетащите `MP4`, `WebM`, `MOV`, `AVI` или `MKV` — встроенный `FFmpeg` автоматически сконвертирует видео в плавный зацикленный GIF.
 * **⚡ Многопоточная нарезка и авто-сжатие под 5 МБ:** нативный движок на **Rust + Gifsicle** режет анимацию в несколько потоков с низким приоритетом и автоматически дожимает фрагменты под лимит Steam (`< 5 МБ`).
 * **🧬 Автоматический Hex-патч высоты:** при экспорте длинных витрин Мастерской автоматически патчит байты `PNG` / `GIF` для отображения на всю высоту.
 * **👁️ Живой предпросмотр профиля Steam 1:1:** локальный вход через встроенный Microsoft WebView2 подгружает ваш реальный фон (включая видео-фоны), аватар, рамку, уровень, значки, друзей, группы и витрины.
-* **📋 Ручной режим (F12) + RU/EN + уведомления об обновлениях:** всегда можно сохранить файлы на ПК с готовым кодом `F12` под выбранный шаблон; интерфейс полностью переведён на русский и английский языки, а в шапке автоматически появляется уведомление при выходе новых версий на GitHub.
+* **📋 Ручной режим (F12) + полная локализация RU / EN:** всегда можно сохранить файлы на ПК с готовым кодом `F12` под выбранный шаблон; интерфейс переводится на русский и английский языки на лету.
 
 ---
 
@@ -52,15 +56,14 @@
 
 Программа распространяется в виде установщика **`SLYCOR_Setup_0.2.0.exe`**. Вся обработка файлов, нарезка и авторизация в Steam происходят **исключительно локально на вашем ПК** — пароли, токены и cookie никуда не передаются.
 
-🔍 **[Проверить SLYCOR_Setup_0.2.0.exe на VirusTotal](https://github.com/Cornix1999/slycor/releases/latest)** *(ссылка на свежий отчёт будет добавлена сразу после загрузки релиза)*
+🔍 **[Открыть отчёт VirusTotal для SLYCOR_Setup_0.2.0.exe](https://www.virustotal.com/gui/file/a50fe5cd1ceaac64c2f06c0a4e5511e95ac6525e9458c65204915eab3d492330)**
 
 <div align="center">
   <img src="virustotal.png" alt="Отчет VirusTotal SLYCOR" width="85%" />
 </div>
 
-> **⚠️ Примечание по Windows SmartScreen и антивирусам (False Positive):**
-> Поскольку это независимый бесплатный проект без коммерческого сертификата цифровой подписи (*Code Signing*), **Windows SmartScreen** может показать синее окно защиты при первом запуске, а 1–2 малоизвестных движка на VirusTotal иногда реагируют на упаковщик Inno Setup.
-> * **Все ведущие антивирусы** (Kaspersky, ESET-NOD32, BitDefender, Avast, DrWeb, Windows Defender и др.) подтверждают, что файл чист (**Undetected**).
+> **⚠️ Примечание по Windows SmartScreen:**
+> Файл чист по данным антивирусов (**0 обнаружений на VirusTotal**), однако поскольку это независимый бесплатный проект без коммерческого сертификата цифровой подписи (*Code Signing*), **Windows SmartScreen** может показать синее окно защиты при первом запуске.
 > * Чтобы запустить установщик в Windows 10/11, нажмите **«Подробнее» (More info) ➔ «Всё равно запустить» (Run anyway)**.
 
 ---
@@ -80,12 +83,18 @@
 
 **SLYCOR** is a fast, free, and 100% local desktop tool for designing, slicing, previewing, and publishing Steam profile showcases (`Artwork`, `Screenshots`, `Featured Artwork`, `Workshop`, `Avatar`).
 
-* **1-Click Auto-Upload to Steam:** Built-in 3-step publishing wizard inspects your Steam profile slots, uploads slices with an invisible title (`⠀`), and applies the showcase directly to your profile — no browser or `F12` console required. Includes Workshop row picker, Artwork/Screenshots switch, cancelable queue, and a floating mini-widget.
+### ✨ What's New in `v0.2.0-alpha`
+* **1-Click Auto-Upload to Steam:** Built-in 3-step publishing wizard inspects your Steam profile slots, uploads slices with an invisible title (`⠀`), and applies the showcase directly to your profile — no browser or `F12` console required. Includes Workshop row picker, Artwork/Screenshots switch, Avatar auto-apply, cancelable queue, and a floating mini-widget.
+* **Projects (`.slycor`) & Auto-Save:** Local `IndexedDB` session persistence (preserving PNG transparency and transform settings), saved showcase order/visibility in `localStorage`, plus portable `.slycor` project files (`Ctrl+S`).
+* **Friends & Groups Restored:** Friends and Groups sidebar blocks are back in the live 1:1 Steam profile mockup.
+* **Hotkeys, Drag-and-Drop & Update Notifier:** Added keyboard shortcuts (`Ctrl+Tab`, `Space`, `Ctrl+S`, `Ctrl+E`), Explorer drag-and-drop, and background GitHub release notifications.
+* **Key Fixes:** Fixed 4K/HDR/`ycgco` video conversion in `FFmpeg`, `Gifsicle` crop order, black border artifacts, unintended Hex-patching on non-Workshop presets, and Steam login window error (`HRESULT 0x8007139F`).
+
+### 🔥 Core Features
 * **Pixel-Perfect Slicing & Stacking:** Supports 1, 2, or 3 stacked Workshop rows, custom gap adjustment, and automatic stripe removal for pre-sliced Workshop artworks.
-* **Projects (`.slycor`) & Auto-Save:** Local `IndexedDB` session persistence (preserving PNG transparency and transform settings) plus portable `.slycor` project files.
-* **Video to GIF & Multi-threaded Compression:** Built-in `FFmpeg` (including 4K/HDR fixes) + `Gifsicle` pipeline converts videos to GIF and automatically optimizes every slice to stay under Steam's **5 MB limit**.
+* **Video to GIF & Multi-threaded Compression:** Built-in `FFmpeg` + `Gifsicle` pipeline converts videos to GIF and automatically optimizes every slice to stay under Steam's **5 MB limit**.
 * **1:1 Live Steam Profile Mockup:** Preview your artwork directly against your actual Steam background (static or video), avatar frame, level, badges, friends, and groups via embedded WebView2.
-* **Full RU / EN Localization & Update Notifier:** Instant language switch in the About window and background GitHub release notifications.
+* **Full RU / EN Localization:** Instant language switch in the About window.
 
 ---
 
@@ -103,6 +112,7 @@ SLYCOR полностью бесплатен и не имеет закрытог
 
 ---
 
+<a id="license"></a>
 ## 📄 License
 
 **SLYCOR** is distributed as **Freeware (Closed Source)**.  
