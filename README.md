@@ -110,7 +110,7 @@ SLYCOR полностью бесплатен и не имеет закрытог
 * 💛 **Разовый донат через [DonationAlerts](https://www.donationalerts.com/r/cornixen)**
 * 🐛 **Сообщить о баге или предложить идею:** [GitHub Issues](https://github.com/Cornix1999/slycor/issues)
 * 💬 **Сообщить о баге или предложить идею:** [Сообщество ВКонтакте](https://vk.ru/slycor) *(можно скинуть скриншот в сообщения группы)*
-* 📢 **Новости и анонсы обновлений:** [Telegram-канал](t.me/slycor_app)
+* 📢 **Новости и анонсы обновлений:** [Telegram-канал](https://t.me/slycor_app)
 ---
 
 <a id="license"></a>
