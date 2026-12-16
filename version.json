@@ -1,10 +1,11 @@
 {
   "latest": {
-    "version": "0.2.0",
-    "url": "https://github.com/Cornix1999/slycor/releases/latest",
-    "notes": {
-      "ru": "Авто-загрузка витрин в Steam в 1 клик, проекты .slycor, автосохранение сессий, фиксы 4K/HDR видео и полная локализация RU/EN.",
-      "en": "1-click Steam showcase auto-upload, .slycor projects, session auto-save, 4K/HDR video fixes, and full RU/EN localization."
+    "version": "0.3.0",
+    "url": "https://github.com/Cornix1999/slycor/releases/tag/v0.3.0",
+    "installer": {
+      "size": 52943577,
+      "sha256": "d574a0161befed408ca33d5be8ddb3f0e25866d5d95087077b57371cfe0592cb",
+      "signature": "IsfLmJYREfn69FNguutN/wMVEoi4xEXwzXmAB6q/dJAT7OCIxHNBz+/+nO/Xcztq3Dr8Rh7tm9GQTQdm4aWGAA=="
     }
   }
 }
