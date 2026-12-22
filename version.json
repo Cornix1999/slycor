@@ -1,11 +1,11 @@
 {
   "latest": {
-    "version": "0.3.1",
-    "url": "https://github.com/Cornix1999/slycor/releases/tag/v0.3.1",
+    "version": "0.4.0",
+    "url": "https://github.com/Cornix1999/slycor/releases/tag/v0.4.0",
     "installer": {
-      "size": 52985349,
-      "sha256": "710f593de2774e1fd5f3318d84a2197889df13eb6cd0eee8c481dabc97c24b76",
-      "signature": "z0GZEyTjkdUuV4hhN67XaRKWQGJM5iMm48aYIzIZ2mijTRNhEJJB6r7cA89oKV7McsPaTGS/w/gU+BRc0TrQCQ=="
+      "size": 53139486,
+      "sha256": "3427e314e3d29a2fc9d3d3afd57489427f55e7e8503e07d8c67ac3c6d8f57775",
+      "signature": "pUrYdNydsqdPRCZnUB45b1PnhjNCT92BHix4qsOs6EikMZKoPYXKAWSNNMKraTfp68K+CuZkgXHZEj7+zxfvAg=="
     }
   }
 }
